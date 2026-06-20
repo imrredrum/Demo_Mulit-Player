@@ -1,8 +1,13 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
-};
 
-export default nextConfig;
+  // Setting up GitHub Pages
+  output: 'export',
+  basePath: '/multi-player',
+  assetPrefix: '/multi-player/',
+}
+
+export default nextConfig
