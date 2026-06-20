@@ -82,6 +82,11 @@ const AddChannel: React.FC = () => {
           error={!!error}
           helperText={error}
           slotProps={{
+            input: {
+              sx: {
+                bgcolor: 'background.paper',
+              },
+            },
             formHelperText: {
               sx: {
                 position: 'absolute',
