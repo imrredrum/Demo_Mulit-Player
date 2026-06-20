@@ -8,8 +8,8 @@ const nextConfig: NextConfig = {
 
   // Setting up GitHub Pages
   output: 'export',
-  basePath: isProd ? '/multi-player' : '',
-  assetPrefix: isProd ? '/multi-player/' : '',
+  basePath: isProd ? '/Demo_Multi-Player' : '',
+  assetPrefix: isProd ? '/Demo_Multi-Player/' : '',
   images: {
     unoptimized: true,
   },
